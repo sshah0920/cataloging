@@ -1,0 +1,47 @@
+{
+  "feed": {
+    "offers": [
+      {
+        "appId": ["abc"],
+        "availability": {
+          "end": "2025-06-29T02:00:00Z",
+          "start": "2025-06-28T23:00:00Z"
+        },
+        "customAttributes": {
+          "id": "something"
+        },
+        "duration": "PT3H",
+        "id": "okay",
+        "payStructure": "Subscription",
+        "production": {
+          "id": "value",
+          "scope": "SportsEvent"
+        },
+        "resolutions": ["SD"],
+        "templateId": "1"
+      }
+    ]
+  },
+  "contentFeed": {
+    "productions": [
+      {
+        "id": "value",
+        "primaryTitle": {
+          "localizedStrings": [
+            {
+              "rawLocale": "en-US",
+              "text": "Philadelphia Phillies at Atlanta Braves"
+            }
+          ]
+        },
+        "posterImages": [
+          {
+            "height": 1080,
+            "url": "https://via.placeholder.com/150",
+            "width": 810
+          }
+        ]
+      }
+    ]
+  }
+}
